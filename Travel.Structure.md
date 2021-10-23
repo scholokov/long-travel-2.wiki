@@ -4,22 +4,22 @@
 
 ### Header
 
-* Название
-* хлебные крошки с категорией (если их несколько, указывается первая)
-* Превью
-* Город, Область (обязательно для Украины, для остальных стран - необязательно), страна
-* Временной период
-* Карта
+* [Название](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Хлебные крошки с категорией (если их несколько, указывается первая)](https://github.com/scholokov/long-travel-2/wiki/Travels.Category)
+* [Превью](https://github.com/scholokov/long-travel-2/wiki/Travels.Preview)
+* [Город, Область (обязательно для Украины, для остальных стран - необязательно), страна](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Временной период](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Карта](https://github.com/scholokov/long-travel-2/wiki/Travels.Map)
 
 ### Body, состоящее из логических блоков, которых может быть неограниченное количество, но не менее одного. Типовой блок состоит из
 
-* Название (необязательное)
-* Город, Область (обязательно для Украины, для остальных стран - необязательно), страна
-* Временной период
-* Галерея с фото и видео (необязательно)
-* Youtube видео/галерея (в любом варианте - необязательное)
+* [Название (необязательное)](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Город, Область (обязательно для Украины, для остальных стран - необязательно), страна](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Временной период](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Галерея с фото и видео (необязательно)](https://github.com/scholokov/long-travel-2/wiki/Travels.FotoGallery)
+* [Youtube видео/галерея (в любом варианте - необязательное)](https://github.com/scholokov/long-travel-2/wiki/Travel.YoutubeVideo-Gallery)
 
 ### Footer
 
-* Дата публикации
-* Категория
+* [Дата публикации](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Категория](https://github.com/scholokov/long-travel-2/wiki/Travels.Category)
