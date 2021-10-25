@@ -18,6 +18,7 @@
 * [Временной период](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 * [Галерея с фото и видео (необязательно)](https://github.com/scholokov/long-travel-2/wiki/Travels.FotoGallery)
 * [Youtube видео/галерея (в любом варианте - необязательное)](https://github.com/scholokov/long-travel-2/wiki/Travel.YoutubeVideo-Gallery)
+* [Текстовое описание](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 
 ### Footer
 
