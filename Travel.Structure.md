@@ -1,6 +1,10 @@
 # 1. Структура
 
-1.1 типовая структура путешествия:
+1.1 Обязательные блоки присутствуют всегда и наоборот
+
+1.2 Порядок блоков всегда одинаковый
+
+1.2 типовая структура путешествия:
 
 ### Header
 
@@ -18,7 +22,7 @@
 * [Временной период](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 * [Галерея с фото и видео (необязательно)](https://github.com/scholokov/long-travel-2/wiki/Travels.FotoGallery)
 * [Youtube видео/галерея (в любом варианте - необязательное)](https://github.com/scholokov/long-travel-2/wiki/Travel.YoutubeVideo-Gallery)
-* [Текстовое описание](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Текстовое описание (необязательно)](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 
 ### Footer
 
