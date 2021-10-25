@@ -14,6 +14,7 @@
 * [Город, Область (обязательно для Украины, для остальных стран - необязательно), страна](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 * [Временной период](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 * [Карта](https://github.com/scholokov/long-travel-2/wiki/Travels.Map)
+* [Текстовое описание (необязательно)](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
 
 ### Body, состоящее из логических блоков, которых может быть неограниченное количество, но не менее одного. Типовой блок состоит из
 
