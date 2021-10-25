@@ -8,7 +8,7 @@
 
 ### Header
 
-* [Название](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
+* [Название](https://github.com/scholokov/long-travel-2/wiki/Travels.Content) *
 * [Хлебные крошки с категорией (если их несколько, указывается первая)](https://github.com/scholokov/long-travel-2/wiki/Travels.Category)
 * [Превью](https://github.com/scholokov/long-travel-2/wiki/Travels.Preview)
 * [Город, Область (обязательно для Украины, для остальных стран - необязательно), страна](https://github.com/scholokov/long-travel-2/wiki/Travels.Content)
