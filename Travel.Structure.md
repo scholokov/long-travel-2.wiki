@@ -30,6 +30,7 @@
 * [Дата публикации](https://github.com/scholokov/long-travel-2/wiki/Travels.Content) *
 * [Категория](https://github.com/scholokov/long-travel-2/wiki/Travels.Category) *
 
+
 Отметки: 
 
 *-Блоки, которые должны присутствовать в каждом путешествии
