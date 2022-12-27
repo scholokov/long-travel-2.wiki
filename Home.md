@@ -40,7 +40,9 @@ Wordpress, PHP, JavaScript
 ## Інтеграції:
 TravelMap, Mapbox, OpenStreetMap, Maxar
 
+Google Photos
+
 Google Maps
 
-Google Photos
+
 
