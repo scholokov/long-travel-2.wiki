@@ -38,5 +38,7 @@ https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=344%3A13&t
 Wordpress, PHP, JavaScript
 
 ## Інтеграції:
-
+TravelMap, Mapbox, OpenStreetMap, Maxar
+Google Maps
+Google Photos
 
