@@ -26,11 +26,13 @@
 |           | iOS                | Safari  | Повна 
 
 ## Графічні вимоги:
-| Платформа | 
-| Десктоп
-| Десктоп
-| Планшет
-| Телефон
+https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=344%3A13&t=Z9tJ803tdjqTWnmE-0
+| Платформа | Ширина екрану
+| ---       | ---
+| Десктоп   | 1920px
+| Десктоп   | 1440px 
+| Планшет   | 768px
+| Телефон   | 360px
 
 ## Технології:
 Wordpress, PHP, JavaScript
