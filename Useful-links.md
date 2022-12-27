@@ -4,7 +4,7 @@ Here you can find useful links:
 https://github.com/scholokov/long-travel-2/issues
 2. Our product:
 https://long-travel.live/travels/
-3.Test environment: 
+3. Test environment: 
 https://test.long-travel.live/
 4. Here you can find all historical information: 
 https://portal.qax-camp.com.ua/qax-8-0-travel-2-0/
