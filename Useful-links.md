@@ -15,5 +15,5 @@ https://drive.google.com/file/d/1bqe5TLGJ9k5_UGmQ_LBPEaxxXeo1hnKt/view
 7. Test cases can be found: https://www.gurock.com/testrail/  Login and password you can ask [PO](https://github.com/scholokov)
 8. About github: https://portal.qax-camp.com.ua/courses/github/
 9. All about Travel on Portal: https://www.qax-camp.com.ua/courses/project-travel/ (if you haven't access, please connect with 
-[PO_Denis Scholokov](https://github.com/scholokov) 
+[PO_Denis Scholokov](https://github.com/scholokov)) 
 
