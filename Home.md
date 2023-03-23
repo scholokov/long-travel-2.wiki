@@ -20,7 +20,7 @@
 || Мапа | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.4-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-%D0%9C%D0%B0%D0%BF%D0%B0) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
 || Фотогалереї | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.5-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-%D0%A4%D0%BE%D1%82%D0%BE%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%97) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
 || Youtube Галереї | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.6-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-Youtube-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%97) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
-|| Подорож. URL | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.7-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-URL) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
+|| Подорож. URL | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.7-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-URL) 
 | Сторінка команди розробки || [Опис](https://github.com/scholokov/long-travel-2/wiki/5.-%D0%A1%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BA%D0%B8)
 | Корисні посилання || [Опис](https://github.com/scholokov/long-travel-2/wiki/6.-%D0%9A%D0%BE%D1%80%D0%B8%D1%81%D0%BD%D1%96-%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F)
 
