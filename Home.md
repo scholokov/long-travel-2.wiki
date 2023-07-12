@@ -16,6 +16,6 @@
 || Пошук | [Опис](https://github.com/scholokov/long-travel-2/wiki/3.4-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D1%96.--%D0%9F%D0%BE%D1%88%D1%83%D0%BA) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=1957-37&t=7E9eu3VPTfTaBhg2-0) 
 | Подорож (типова сторінка)| | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
 || Стандартні блоки | [Опис](https://github.com/scholokov/long-travel-2/wiki/4.3-%D0%9F%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6.-%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%96-%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8) | [Дизайн](https://www.figma.com/file/mh7iDnG6ec7yiC0SCGad7L/Long-Travel?node-id=986-6&t=7E9eu3VPTfTaBhg2-0) 
-| Сторінка команди розробки || [Опис](https://github.com/scholokov/long-travel-2/wiki/5.-%D0%A1%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BA%D0%B8)
-| Корисні посилання || [Опис](https://github.com/scholokov/long-travel-2/wiki/6.-%D0%9A%D0%BE%D1%80%D0%B8%D1%81%D0%BD%D1%96-%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F)
+| Сторінка команди розробки || [Опис](https://github.com/scholokov/long-travel-2/wiki/6.-%D0%A1%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8-%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BA%D0%B8)
+| Корисні посилання || [Опис](https://github.com/scholokov/long-travel-2/wiki/7.-%D0%9A%D0%BE%D1%80%D0%B8%D1%81%D0%BD%D1%96-%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F)
 
