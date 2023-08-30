@@ -1,3 +1,9 @@
+[Нові вимоги](https://qax.gitbook.io/qax-travel/)
+
+
+
+
+
 
 Загальні вимоги
 
